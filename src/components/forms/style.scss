@@ -1,0 +1,43 @@
+.input {
+    display: flex;
+    align-items: center;
+    .input_icon {
+        // width: 54px;
+        // height: 54px;
+        width: 58px;
+        height: 58px;
+        border: 1px solid $color-text;
+        border-radius: 10px;
+        border: 2px solid $primary-color;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        color: $primary-color;
+        margin: 0px 10px 0px 0px;
+    }
+    .icon_from_Control {
+        flex-grow: 1;
+        .MuiTextField-root {
+            // height: 54px;
+            height: 58px;
+            border: 2px solid $primary-color;
+            border-radius: 10px;
+        }
+        .MuiOutlinedInput-notchedOutline {
+            border-width: 0px !important;
+        }
+    }
+    .from_Control {
+        flex-grow: 1;
+        border: 1px solid #000000;
+        border-radius: 5px;
+        .MuiTextField-root input {
+            height: 40px;
+            padding: 0px 14px;
+        }
+        .MuiOutlinedInput-notchedOutline {
+            border-width: 0px !important;
+        }
+    }
+}

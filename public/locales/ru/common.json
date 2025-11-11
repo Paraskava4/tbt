@@ -1,0 +1,119 @@
+{
+    "appBar": {
+        "about": {
+            "name": "О проекте"
+        },
+        "helpAndFaqs": {
+            "name": "Справка и часто задаваемые вопросы"
+        },
+        "privacyAndData": {
+            "name": "Конфиденциальность и данные"
+        },
+        "useContact": {
+            "name": "Использовать контакт"
+        },
+        "home": {
+            "name": "Главная"
+        },
+        "search": {
+            "name": "Поиск"
+        },
+        "mobileApp": {
+            "name": "Мобильное приложение"
+        }
+    },
+    "footer": {
+        "menuList": {
+            "home": {
+                "name": "Главная"
+            },
+            "search": {
+                "name": "Поиск"
+            },
+            "mobileApp": {
+                "name": "Мобильное приложение"
+            }
+        },
+        "text": "Финансирование и поддержка проекта Toolbox Talks и мобильных приложений предоставлены Государственным департаментом труда и промышленности штата Вашингтон, проект по безопасности и здравоохранению."
+    },
+    "search_page": {
+        "title": "Поиск"
+    },
+    "mobileApp": {
+        "title": "Также доступно в мобильном приложении",
+        "android_text": "Android приложение",
+        "ios_text": "Apple приложение"
+    },
+    "singleToolboxTack": {
+        "documentToolboxTalkButton": "Документировать обсуждение",
+        "printTalkAndSignSheetButton": "Распечатать обсуждение и лист для подписей",
+        "tags": "Теги",
+        "relatedToolboxTalks": "Связанные обсуждения"
+    },
+    "documentToolboxTalk": {
+        "step1": {
+            "MEETING_LEADER_INFORMATION": "ИНФОРМАЦИЯ О ЛИДЕРЕ СОБРАНИЯ",
+            "project": "Проект",
+            "employer": "Работодатель",
+            "firstName": "Имя",
+            "lastName": "Фамилия",
+            "address": "Адрес",
+            "MEETING_INFORMATION": "ИНФОРМАЦИЯ О СОБРАНИИ",
+            "date": "Дата",
+            "shift": "Смена",
+            "inCrew": "Число в команде",
+            "attending": "Число присутствующих",
+            "signature": "Подпись",
+            "addImage": "Добавить изображение",
+            "saveSignature": "Сохранить подпись",
+            "clear": "Очистить",
+            "next": "Далее"
+        },
+        "step2": {
+            "firstName": "Имя",
+            "lastName": "Фамилия",
+            "company": "Компания",
+            "signature": "Подпись",
+            "saveSignature": "Сохранить подпись",
+            "clear": "Очистить",
+            "addTrainee": "+ Добавить участника",
+            "remove": "Удалить",
+            "next": "Далее"
+        },
+        "step3": {
+            "additionalNotes": "Дополнительные примечания",
+            "submit": "Отправить"
+        }
+    },
+    "signatureComponent": {
+        "saveSignature": "Сохранить подпись",
+        "clear": "Очистить"
+    },
+    "formErrors": {
+        "REQUIRED": "Это поле обязательно для заполнения",
+        "FIRST_NAME_REQUIRED": "Имя обязательно",
+        "LAST_NAME_REQUIRED": "Фамилия обязательна",
+        "PROJECT_REQUIRED": "Проект обязателен",
+        "EMPLOYER_REQUIRED": "Работодатель обязателен",
+        "ADDRESS_REQUIRED": "Адрес обязателен",
+        "DATE_REQUIRED": "Дата обязательна",
+        "SHIFT_REQUIRED": "Смена обязательна",
+        "IN_CREW_REQUIRED": "Число в команде обязательно",
+        "ATTENDING_REQUIRED": "Число присутствующих обязательно",
+        "SIGNATURE_REQUIRED": "Подпись обязательна",
+        "ADD_PHOTO_VALID": "Пожалуйста, выберите допустимое фото",
+        "VALID_STR": "Пожалуйста, введите правильный текст",
+        "VALID_EMAIL": "Пожалуйста, введите правильный адрес электронной почты",
+        "MIN_PASSWORD": "Пароль должен содержать не менее 6 символов",
+        "VALID_COUNT": "Пожалуйста, введите правильное количество",
+        "VALID_URL": "Пожалуйста, введите правильный URL",
+        "VALID_IMG": "Пожалуйста, введите допустимый тип изображения",
+        "VALID_MOBILE": "Неверный номер мобильного телефона",
+        "ADDITIONAL_NOTES_REQUIRED": "Дополнительные примечания обязательны"
+    },
+    "contact_us": {
+        "firstName": "Имя",
+        "email": "Электронная почта",
+        "message": "Сообщение"
+    }
+}

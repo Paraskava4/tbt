@@ -1,0 +1,119 @@
+{
+    "appBar": {
+        "about": {
+            "name": "About"
+        },
+        "helpAndFaqs": {
+            "name": "help & Faqs"
+        },
+        "privacyAndData": {
+            "name": "Privacy & Data"
+        },
+        "useContact": {
+            "name": "Use Contact"
+        },
+        "home": {
+            "name": "Home"
+        },
+        "search": {
+            "name": "Search"
+        },
+        "mobileApp": {
+            "name": "Mobile App"
+        }
+    },
+    "footer": {
+        "menuList": {
+            "home": {
+                "name": "Home"
+            },
+            "search": {
+                "name": "Search"
+            },
+            "mobileApp": {
+                "name": "Mobile App"
+            }
+        },
+        "text": "Funding and support for the Toolbox Talks project and mobile apps has been provided by the State of Washington, Department of Labor & Industries, Safety & Health Investment Project."
+    },
+    "search_page": {
+        "title": "Search"
+    },
+    "mobileApp": {
+        "title": "Also Available in Mobile",
+        "android_text":"Android App",
+        "ios_text":"Apple App"
+    },
+    "singleToolboxTack": {
+        "documentToolboxTalkButton": "Document toolbox talk",
+        "printTalkAndSignSheetButton": "Print talk & Sign sheet",
+        "tags": "Tags",
+        "relatedToolboxTalks": "Related Toolbox Talks"
+    },
+    "documentToolboxTalk": {
+        "step1": {
+            "MEETING_LEADER_INFORMATION": "MEETING LEADER INFORMATION",
+            "project": "Project",
+            "employer": "Employer",
+            "firstName": "First Name",
+            "lastName": "Last Name",
+            "address": "Address",
+            "MEETING_INFORMATION": "MEETING INFORMATION",
+            "date": "Date",
+            "shift": "Shift",
+            "inCrew": "# In Crew",
+            "attending": "# Attending",
+            "signature": "Signature",
+            "addImage": "Add Image",
+            "saveSignature": "Save Signature",
+            "clear": "Clear",
+            "next": "Next"
+        },
+        "step2": {
+            "firstName": "First Name",
+            "lastName": "Last Name",
+            "company": "Company",
+            "signature": "Signature",
+            "saveSignature": "Save Signature",
+            "clear": "Clear",
+            "addTrainee": "+ Add Trainee",
+            "remove": "remove",
+            "next": "Next"
+        },
+        "step3": {
+            "additionalNotes": "Additional Notes",
+            "submit": "Submit"
+        }
+    },
+    "signatureComponent": {
+        "saveSignature": "Save Signature",
+        "clear": "Clear"
+    },
+    "formErrors": {
+        "REQUIRED": "This Field is required",
+        "FIRST_NAME_REQUIRED": "First Name is required",
+        "LAST_NAME_REQUIRED": "Last Name is required",
+        "PROJECT_REQUIRED": "Project is required",
+        "EMPLOYER_REQUIRED": "Employer is required",
+        "ADDRESS_REQUIRED": "Address is required",
+        "DATE_REQUIRED": "Date is required",
+        "SHIFT_REQUIRED": "Shift is required",
+        "IN_CREW_REQUIRED": "Crew count is required",
+        "ATTENDING_REQUIRED": "Attendance count is required",
+        "SIGNATURE_REQUIRED": "Signature is required",
+        "ADD_PHOTO_VALID": "Please Enter Valid Photo",
+        "VALID_STR": "Please Enter Valid Text",
+        "VALID_EMAIL": "Please enter a valid email address",
+        "MIN_PASSWORD": "Password must be 6 Characters long",
+        "VALID_COUNT": "Please Enter Valid Count",
+        "VALID_URL": "Please Enter valid URL",
+        "VALID_IMG": "Please Enter Valid Image Type",
+        "VALID_MOBILE": "Invalid mobile number",
+        "ADDITIONAL_NOTES_REQUIRED": "Additional Notes are required"
+    },
+    "contact_us": {
+        "firstName": "First Name",
+        "email": "Email",
+        "message": "Message"
+    }
+}

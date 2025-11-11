@@ -1,0 +1,7 @@
+{
+    "extends": "next/core-web-vitals",
+    "root": true, // Add this line,
+    "rules": {
+        "react-hooks/exhaustive-deps": "off"
+    }
+}

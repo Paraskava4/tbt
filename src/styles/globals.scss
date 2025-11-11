@@ -1,0 +1,129 @@
+@import "reset";
+@import "_variables";
+@import "_mixins";
+@import "_helpers";
+@import "_elements";
+@import "_typography";
+@import "_forms";
+@import "_utils";
+
+@import "../pages/style";
+@import "../pages/[locale]/single-toolbox-talk/style.scss";
+@import "react-quill/dist/quill.snow.css";
+// @import './globals.css';
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: $secondary-color !important;
+    // overflow: hidden;
+}
+
+@font-face {
+    font-family: "BebasNeue";
+    src: local("BebasNeue Thin"), local("BebasNeue Regular"), url("../fonts/BebasNeue/BebasNeue Regular.ttf") format("truetype"),
+        url("../fonts/BebasNeue/BebasNeue Thin.ttf") format("truetype"), local("BebasNeue Light"),
+        url("../fonts/BebasNeue/BebasNeue Light.ttf") format("truetype"), local("BebasNeue Book"),
+        url("../fonts/BebasNeue/BebasNeue Book.ttf") format("truetype"), local("BebasNeue Bold"),
+        url("../fonts/BebasNeue/BebasNeue Bold.ttf") format("truetype");
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: local("Montserrat Thin"), local("Montserrat Medium"), url("../fonts/Montserrat/Montserrat-Medium.ttf") format("truetype"),
+        url("../fonts/Montserrat/Montserrat-Thin.ttf") format("truetype"), local("Montserrat Thin Italic"),
+        url("../fonts/Montserrat/Montserrat-ThinItalic.ttf") format("truetype"), local("Montserrat ExtraLight"),
+        url("../fonts/Montserrat/Montserrat-ExtraLight.ttf") format("truetype"), local("Montserrat ExtraLight Italic"),
+        url("../fonts/Montserrat/Montserrat-ExtraLightItalic.ttf") format("truetype"), local("Montserrat Light"),
+        url("../fonts/Montserrat/Montserrat-Light.ttf") format("truetype"), local("Montserrat Light Italic"),
+        url("../fonts/Montserrat/Montserrat-LightItalic.ttf") format("truetype"), local("Montserrat Regular"),
+        url("../fonts/Montserrat/Montserrat-Regular.ttf") format("truetype"), local("Montserrat Italic"),
+        url("../fonts/Montserrat/Montserrat-Italic.ttf") format("truetype"), local("Montserrat Medium Italic"),
+        url("../fonts/Montserrat/Montserrat-MediumItalic.ttf") format("truetype"), local("Montserrat SemiBold"),
+        url("../fonts/Montserrat/Montserrat-SemiBold.ttf") format("truetype"), local("Montserrat SemiBold Italic"),
+        url("../fonts/Montserrat/Montserrat-SemiBoldItalic.ttf") format("truetype"), local("Montserrat Bold"),
+        url("../fonts/Montserrat/Montserrat-Bold.ttf") format("truetype"), local("Montserrat Bold Italic"),
+        url("../fonts/Montserrat/Montserrat-BoldItalic.ttf") format("truetype"), local("Montserrat ExtraBold"),
+        url("../fonts/Montserrat/Montserrat-ExtraBold.ttf") format("truetype"), local("Montserrat ExtraBold Italic"),
+        url("../fonts/Montserrat/Montserrat-ExtraBoldItalic.ttf") format("truetype"), local("Montserrat Black"),
+        url("../fonts/Montserrat/Montserrat-Black.ttf") format("truetype"), local("Montserrat Black Italic"),
+        url("../fonts/Montserrat/Montserrat-BlackItalic.ttf") format("truetype");
+    font-style: normal;
+}
+
+/* spin button remove */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+    display: none;
+}
+
+/* swal css override */
+.swal2-container {
+    z-index: 99999;
+}
+
+/* For Firefox, use these selectors to minimize default styling issues */
+input:-moz-autofill,
+textarea:-moz-autofill,
+select:-moz-autofill {
+    background-color: transparent !important;
+    color: inherit !important;
+}
+/* default styling issues for autofill input */
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+    background-color: transparent !important;
+    color: inherit !important;
+    -webkit-box-shadow: 0 0 0px 1000px transparent inset !important;
+    -webkit-text-fill-color: inherit !important;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+.sigCanvas {
+    border: 1px solid;
+    border-radius: 4px;
+}
+
+.MuiAutocomplete-hasClearIcon.css-1viv3xz-MuiAutocomplete-root .MuiAutocomplete-inputRoot {
+    padding-right: 0px !important;
+}
+
+// .ql-editor img {
+//     max-width: 50% !important;
+//     height: auto !important;
+//     overflow: hidden !important;
+//     object-fit: cover;
+//     min-width: 200px !important;
+//     min-height: 200px !important;
+//     max-width: 200px !important;
+//     max-height: 200px !important;
+//   }
+
+.ql-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.ql-toolbar .ql-formats {
+    flex: 0 0 auto;
+    margin: 2px;
+}
+
+.ql-toolbar > .ql-formats {
+    display: inline-block;
+    width: auto;
+}
+
+.ql-toolbar {
+    background-color: #f4f4f4;
+    padding: 5px;
+}
+
+.ql-toolbar .ql-formats button {
+    margin: 2px;
+    min-width: 32px;
+}

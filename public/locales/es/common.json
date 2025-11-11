@@ -1,0 +1,119 @@
+{
+    "appBar": {
+        "about": {
+            "name": "Acerca de"
+        },
+        "helpAndFaqs": {
+            "name": "Ayuda y Preguntas Frecuentes"
+        },
+        "privacyAndData": {
+            "name": "Privacidad y Datos"
+        },
+        "useContact": {
+            "name": "Usar Contacto"
+        },
+        "home": {
+            "name": "Inicio"
+        },
+        "search": {
+            "name": "Buscar"
+        },
+        "mobileApp": {
+            "name": "Aplicación Móvil"
+        }
+    },
+    "footer": {
+        "menuList": {
+            "home": {
+                "name": "Inicio"
+            },
+            "search": {
+                "name": "Buscar"
+            },
+            "mobileApp": {
+                "name": "Aplicación Móvil"
+            }
+        },
+        "text": "El financiamiento y apoyo para el proyecto Toolbox Talks y las aplicaciones móviles ha sido proporcionado por el Estado de Washington, Departamento de Labor e Industrias, Proyecto de Inversión en Seguridad y Salud."
+    },
+    "search_page": {
+        "title": "Buscar"
+    },
+    "mobileApp": {
+        "title": "También Disponible en Móvil",
+        "android_text":"Aplicación de Android",
+        "ios_text":"aplicación ios"
+    },
+    "singleToolboxTack": {
+        "documentToolboxTalkButton": "Documentar charla de seguridad",
+        "printTalkAndSignSheetButton": "Imprimir charla y hoja de firmas",
+        "tags": "Etiquetas",
+        "relatedToolboxTalks": "Charlas de seguridad relacionadas"
+    },
+    "documentToolboxTalk": {
+        "step1": {
+            "MEETING_LEADER_INFORMATION": "INFORMACIÓN DEL LÍDER DE LA REUNIÓN",
+            "project": "Proyecto",
+            "employer": "Empleador",
+            "firstName": "Nombre",
+            "lastName": "Apellido",
+            "address": "Dirección",
+            "MEETING_INFORMATION": "INFORMACIÓN DE LA REUNIÓN",
+            "date": "Fecha",
+            "shift": "Turno",
+            "inCrew": "# En el equipo",
+            "attending": "# Asistentes",
+            "signature": "Firma",
+            "addImage": "Agregar imagen",
+            "saveSignature": "Guardar firma",
+            "clear": "Borrar",
+            "next": "Siguiente"
+        },
+        "step2": {
+            "firstName": "Nombre",
+            "lastName": "Apellido",
+            "company": "Empresa",
+            "signature": "Firma",
+            "saveSignature": "Guardar firma",
+            "clear": "Borrar",
+            "addTrainee": "+ Agregar aprendiz",
+            "remove": "eliminar",
+            "next": "Siguiente"
+        },
+        "step3": {
+            "additionalNotes": "Notas adicionales",
+            "submit": "Enviar"
+        }
+    },
+    "signatureComponent": {
+        "saveSignature": "Guardar firma",
+        "clear": "Borrar"
+    },
+    "formErrors": {
+        "REQUIRED": "Este campo es obligatorio",
+        "FIRST_NAME_REQUIRED": "Se requiere el nombre",
+        "LAST_NAME_REQUIRED": "Se requiere el apellido",
+        "PROJECT_REQUIRED": "Se requiere el proyecto",
+        "EMPLOYER_REQUIRED": "Se requiere el empleador",
+        "ADDRESS_REQUIRED": "Se requiere la dirección",
+        "DATE_REQUIRED": "Se requiere la fecha",
+        "SHIFT_REQUIRED": "Se requiere el turno",
+        "IN_CREW_REQUIRED": "Se requiere el número de tripulación",
+        "ATTENDING_REQUIRED": "Se requiere el número de asistentes",
+        "SIGNATURE_REQUIRED": "Se requiere la firma",
+        "ADD_PHOTO_VALID": "Por favor, introduzca una foto válida",
+        "VALID_STR": "Por favor, introduzca un texto válido",
+        "VALID_EMAIL": "Por favor, introduzca una dirección de correo válida",
+        "MIN_PASSWORD": "La contraseña debe tener 6 caracteres",
+        "VALID_COUNT": "Por favor, introduzca una cantidad válida",
+        "VALID_URL": "Por favor, introduzca una URL válida",
+        "VALID_IMG": "Por favor, introduzca un tipo de imagen válida",
+        "VALID_MOBILE": "Número de móvil no válido",
+        "ADDITIONAL_NOTES_REQUIRED": "Se requieren notas adicionales"
+    },
+    "contact_us": {
+        "firstName": "Nombre",
+        "email": "Correo electrónico",
+        "message": "Mensaje"
+    }
+}

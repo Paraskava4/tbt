@@ -1,0 +1,117 @@
+{
+    "appBar": {
+        "about": {
+            "name": "À propos"
+        },
+        "helpAndFaqs": {
+            "name": "Aide et FAQs"
+        },
+        "privacyAndData": {
+            "name": "Confidentialité et Données"
+        },
+        "useContact": {
+            "name": "Utiliser Contact"
+        },
+        "home": {
+            "name": "Accueil"
+        },
+        "search": {
+            "name": "Recherche"
+        },
+        "mobileApp": {
+            "name": "Application Mobile"
+        }
+    },
+    "footer": {
+        "menuList": {
+            "home": {
+                "name": "Accueil"
+            },
+            "search": {
+                "name": "Recherche"
+            },
+            "mobileApp": {
+                "name": "Application Mobile"
+            }
+        },
+        "text": "Le financement et le soutien pour le projet Toolbox Talks et les applications mobiles ont été fournis par l'État de Washington, Département du Travail et des Industries, Projet d'Investissement en Sécurité et Santé."
+    },
+    "search_page": {
+        "title": "Recherche"
+    },
+    "mobileApp": {
+        "title": "Aussi Disponible sur Mobile"
+    },
+    "singleToolboxTack": {
+        "documentToolboxTalkButton": "Documenter la causerie sécurité",
+        "printTalkAndSignSheetButton": "Imprimer causerie & feuille de signatures",
+        "tags": "Étiquettes",
+        "relatedToolboxTalks": "Causeries sécurité liées"
+    },
+    "documentToolboxTalk": {
+        "step1": {
+            "MEETING_LEADER_INFORMATION": "INFORMATIONS DU CHEF DE RÉUNION",
+            "project": "Projet",
+            "employer": "Employeur",
+            "firstName": "Prénom",
+            "lastName": "Nom",
+            "address": "Adresse",
+            "MEETING_INFORMATION": "INFORMATIONS DE LA RÉUNION",
+            "date": "Date",
+            "shift": "Équipe",
+            "inCrew": "# Dans l'équipe",
+            "attending": "# Participants",
+            "signature": "Signature",
+            "addImage": "Ajouter image",
+            "saveSignature": "Enregistrer signature",
+            "clear": "Effacer",
+            "next": "Suivant"
+        },
+        "step2": {
+            "firstName": "Prénom",
+            "lastName": "Nom",
+            "company": "Entreprise",
+            "signature": "Signature",
+            "saveSignature": "Enregistrer signature",
+            "clear": "Effacer",
+            "addTrainee": "+ Ajouter stagiaire",
+            "remove": "supprimer",
+            "next": "Suivant"
+        },
+        "step3": {
+            "additionalNotes": "Notes supplémentaires",
+            "submit": "Soumettre"
+        }
+    },
+    "signatureComponent": {
+        "saveSignature": "Enregistrer signature",
+        "clear": "Effacer"
+    },
+    "formErrors": {
+        "REQUIRED": "Ce champ est requis",
+        "FIRST_NAME_REQUIRED": "Le prénom est requis",
+        "LAST_NAME_REQUIRED": "Le nom de famille est requis",
+        "PROJECT_REQUIRED": "Le projet est requis",
+        "EMPLOYER_REQUIRED": "L'employeur est requis",
+        "ADDRESS_REQUIRED": "L'adresse est requise",
+        "DATE_REQUIRED": "La date est requise",
+        "SHIFT_REQUIRED": "Le quart est requis",
+        "IN_CREW_REQUIRED": "Le nombre d'équipage est requis",
+        "ATTENDING_REQUIRED": "Le nombre de participants est requis",
+        "SIGNATURE_REQUIRED": "La signature est requise",
+        "ADD_PHOTO_VALID": "Veuillez entrer une photo valide",
+        "VALID_STR": "Veuillez entrer un texte valide",
+        "VALID_EMAIL": "Veuillez entrer une adresse e-mail valide",
+        "MIN_PASSWORD": "Le mot de passe doit comporter 6 caractères",
+        "VALID_COUNT": "Veuillez entrer un nombre valide",
+        "VALID_URL": "Veuillez entrer une URL valide",
+        "VALID_IMG": "Veuillez entrer un type d'image valide",
+        "VALID_MOBILE": "Numéro de mobile non valide",
+        "ADDITIONAL_NOTES_REQUIRED": "Des notes supplémentaires sont requises"
+    },
+    "contact_us": {
+        "firstName": "Prénom",
+        "email": "Courriel",
+        "message": "Message"
+    }
+}
